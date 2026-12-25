@@ -11,6 +11,7 @@
 
 <div align="center">
   
+[![](https://img.shields.io/static/v1?label&message=Website&style=for-the-badge&color=0b2a5b)](https://todatabeyond.com)
 [![](https://img.shields.io/static/v1?label&logo=substack&message=Newsletter&style=for-the-badge&color=black)](https://youssefh.substack.com/)
 [![](https://img.shields.io/static/v1?label&logo=substack&message=Blog&style=for-the-badge&color=black)](https://youssefh.substack.com/)
 [![](https://img.shields.io/static/v1?label&logo=linkedin&message=linkedin&style=for-the-badge&color=black)](https://www.linkedin.com/company/to-data-beyond)
@@ -20,6 +21,8 @@
 ## 🎯 Our mission
 
 [To Data & Beyond](https://youssefh.substack.com/) is a publication that creates advanced content on AI, GenAI, LLMs and data science.
+
+Everything is on **[todatabeyond.com](https://todatabeyond.com)**: the [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses).
 
 ## 🔍 What we cover
 
@@ -42,5 +45,5 @@ We're always excited to collaborate with AI practitioners and creators. Have an 
 ---
 
 <div align="center">
-  <i><a href="https://decodingml.substack.com/">Join us in Mastering Data Science & AI—Beyond the Basics!</a></i>
+  <i><a href="https://todatabeyond.com">Join us in Mastering Data Science & AI—Beyond the Basics!</a></i>
 </div>
