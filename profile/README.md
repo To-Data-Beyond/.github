@@ -1,4 +1,4 @@
-<p align="center"><img src="[https://github.com/DecodingML/.github/blob/main/media/banner.jpg?raw=true](https://github.com/user-attachments/assets/053891c6-f117-47ba-a81b-c916b657fe6f)"></p>
+<p align="center"><img src="https://github.com/user-attachments/assets/053891c6-f117-47ba-a81b-c916b657fe6f" alt="To Data &amp; Beyond: Mastering Data Science &amp; AI, Beyond the Basics"></p>
 
 <img width="1536" height="1024" alt="WhatsApp Image 2026-08-01 at 3 44 58 PM" src="https://github.com/user-attachments/assets/dc5adad5-3ecc-439b-8500-b947ed90ae04" />
 
